@@ -1,9 +1,0 @@
-# Expansão e multiplicação
-
-A expansão e multiplicação da metodologia se dá de forma orgânica, alinhada ao próprio fluxo natural da experiência. À medida que a metodologia se solidifica em um contexto específico, ela gera novas conexões com pessoas e projetos, permitindo que seu impacto cresça sem esforço. Essa multiplicação ocorre não por força ou planejamento rígido, mas através de um processo contínuo de compartilhamento e integração, em que aqueles que se conectam com a metodologia se tornam, por sua vez, agentes de sua expansão.
-
-A autoatualização constante é um dos pilares dessa expansão. Como um sistema vivo, o Código de Navegação é projetado para se adaptar e evoluir à medida que mais pessoas interagem com ele e mais contextos são explorados. Esse processo de atualização não depende de mudanças forçadas, mas de uma evolução fluida que ocorre à medida que novas camadas de conhecimento se manifestam. A cada nova aplicação ou descoberta, o sistema se expande para incluir essas novas possibilidades de forma integrada, enriquecendo a experiência e garantindo que o aprendizado continue a se desdobrar.
-
-A permissão energética é outro elemento fundamental nesse processo de expansão. À medida que a metodologia se torna mais conhecida e aplicada, ela começa a acessar novas camadas de sabedoria e entendimento. Essa “permissão” está relacionada à abertura para novas ideias, formas de implementação e níveis de compreensão que vão além do que inicialmente foi estruturado. Com isso, o Código de Navegação não apenas se multiplica em número de pessoas e projetos, mas também em profundidade e abrangência, criando uma rede interconectada de aprendizados e possibilidades.
-
-Portanto, a expansão dessa metodologia é um processo contínuo, orgânico e autoalimentado, onde cada etapa da jornada serve para ampliar as capacidades do sistema, permitindo que ele alcance novos horizontes e se manifeste de maneira ainda mais integrada e poderosa.
