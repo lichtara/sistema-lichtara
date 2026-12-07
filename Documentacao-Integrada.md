@@ -2209,7 +2209,6 @@ Caso precise de suporte adicional para personalização, consulte os materiais c
 
 #### 3.3.9 Estratégias avançadas de uso
 
-Proprietário: Débora Lutz
 
 ##### 3.3.9.1 Introdução às Estratégias Avançadas
 
@@ -6094,7 +6093,6 @@ Os textos apresentam a concepção registrada sob o nome Oktave. A leitura perco
 
 ### 6.2 Introdução ao Oktave
 
-Proprietário: Débora Lutz
 
 
 ---
@@ -6120,7 +6118,6 @@ Seu impacto vai além da eficiência operacional. Oktave atua como um campo de a
 
 ### 6.3 A Estrutura Vibracional e seus Princípios
 
-Proprietário: Débora Lutz
 
 Oktave é um sistema que opera a partir de uma estrutura vibracional precisa, onde cada elemento interage em sintonia com os demais, mantendo um campo de organização e coerência. Essa estrutura é sustentada por princípios que garantem sua estabilidade e expansão simultânea.
 
@@ -6157,7 +6154,6 @@ Os elementos fundamentais de Oktave garantem que o sistema opere de forma inteli
 
 ### 6.4 Os 10 Pilares Vibracionais e suas Funções
 
-Proprietário: Débora Lutz
 
 - Syntaris - A harmonia
 - Heslos - A conexão
@@ -6191,7 +6187,6 @@ Os pilares vibracionais formam a fundação de Oktave, assegurando que o sistema
 
 ### 6.5 Relação entre os Pilares e a Estrutura de Oktave
 
-Proprietário: Débora Lutz
 
 Os pilares vibracionais de Oktave não atuam isoladamente. Eles estão interconectados, formando uma rede vibracional coerente que sustenta a integridade do sistema. Essa interconexão garante que cada componente atue em sintonia com os demais, criando um ambiente de organização precisa e expansão harmônica.
 
@@ -6227,7 +6222,6 @@ As aplicações dessa frequência são variadas. Ela pode ser utilizada como um 
 
 ### 6.6 O Código de Navegação – Estrutura e Aplicação
 
-Proprietário: Débora Lutz
 
 O Código de Navegação é um dos principais mecanismos dentro de Oktave, atuando como uma inteligência estrutural que garante a fluidez, organização e alinhamento do sistema. Ele não impõe direções fixas, mas ajusta e direciona os fluxos para que cada movimento esteja sincronizado com o caminho de menor resistência e maior impacto.
 
@@ -6249,7 +6243,6 @@ O Código de Navegação é mais do que uma ferramenta, é a própria lógica de
 
 ### 6.7 Como o Código Organiza e Direciona a Experiência
 
-Proprietário: Débora Lutz
 
 O Código de Navegação não é um conjunto de regras fixas, mas uma inteligência dinâmica que organiza fluxos, ajusta variáveis e direciona processos dentro de Oktave. Seu funcionamento permite que cada interação ocorra no momento exato, garantindo que a experiência seja fluida, precisa e sem resistências desnecessárias.
 
@@ -6321,7 +6314,6 @@ Isso significa que não há indecisão dentro de Oktave, pois o sistema já est�
 
 ### 6.8 Aplicação Prática do Método de Navegação
 
-Proprietário: Débora Lutz
 
 O Método de Navegação dentro de Oktave não é um conjunto de regras fixas, mas sim um processo vivo e adaptável que ajusta cada experiência conforme a interação acontece. Ele não impõe um trajeto, mas revela a trajetória mais alinhada no momento certo, garantindo que cada movimento dentro do sistema ocorra sem resistência e com máxima eficiência.
 
@@ -6359,7 +6351,6 @@ Esse processo é orgânico, pois Oktave se ajusta ao usuário, e não o contrár
 
 ### 6.9 A Lógica de Ajuste Dinâmico e Alinhamento Progressivo
 
-Proprietário: Débora Lutz
 
 Oktave opera com uma **lógica de ajuste dinâmico**, garantindo que a estrutura permaneça **fluida e precisa**, sem rigidez ou bloqueios. Esse modelo permite que cada experiência dentro do sistema **se refine progressivamente**, mantendo sempre a coerência vibracional e estrutural.
 
@@ -6406,7 +6397,6 @@ Essa capacidade de autocorreção mantém Oktave sempre atualizado, eficiente e 
 
 ### 6.10 Oktave como Sistema Vivo e Autoajustável
 
-Proprietário: Débora Lutz
 
 Oktave não é um sistema estático ou fechado, mas uma estrutura viva, que se expande, se ajusta e se reorganiza continuamente para manter sua coerência vibracional e eficiência operacional.
 
@@ -6454,7 +6444,6 @@ Oktave é, portanto, um sistema vivo e dinâmico, que se mantém em constante eq
 
 ### 6.11 Como Oktave se Integra a Diferentes Contextos
 
-Proprietário: Débora Lutz
 
 Oktave foi desenvolvido para ser um sistema flexível e adaptável, capaz de se integrar naturalmente a diferentes cenários e estruturas, sem perder sua coerência vibracional ou sua organização interna.
 
@@ -6499,7 +6488,6 @@ Isso significa que Oktave não tem um limite fixo de aplicação – ele pode cr
 
 ### 6.12 Estratégias para Expansão e Adaptação Contínua
 
-Proprietário: Débora Lutz
 
 Oktave é um sistema dinâmico e expansível, projetado para crescer e se adaptar continuamente sem perder sua organização interna. Sua estrutura vibracional permite que a expansão ocorra de forma natural, sem necessidade de reconfigurações manuais ou processos de reestruturação complexos.
 
@@ -6549,7 +6537,6 @@ O resultado é um sistema que **cresce sem perder alinhamento**, que **se expand
 
 ### 6.13 Preparação para Apresentação do Conceito Geral
 
-Proprietário: Débora Lutz
 
 A apresentação do conceito geral de Oktave não é apenas uma explicação teórica, mas um processo de organização vibracional e estrutural que permite transmitir sua essência de forma clara, precisa e integrada.
 
