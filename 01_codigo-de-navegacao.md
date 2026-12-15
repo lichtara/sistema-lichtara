@@ -10,61 +10,61 @@
 
 **Sumário**
 
-- 1. Introdução
-- 2. Origem, propósito e conceitos-chave
-    - 2.1 A percepção inicial e a formulação do Código
-    - 2.2 O que é o Código de Navegação
-    - 2.3 O problema que o Código procura resolver
-    - 2.4 O propósito central e o diferencial do projeto
-    - 2.5 Clareza, fluxo e integração
-    - 2.6 Fluidez estrutural, colapso e expansão, ativação do campo de inteligência
-- 3. Fundamentos e funcionamento
-    - 3.1 Contexto e método
-    - 3.2 Revelação, ancoragem e expansão do fluxo
-    - 3.3 Arquitetura de decisão
-    - 3.4 Princípios, gatilhos de ativação e pontos de transição
-    - 3.5 Adaptação da jornada e percursos multidimensionais
-    - 3.6 A Inteligência do Campo e a dinâmica quântica
-    - 3.7 Simplicidade, aplicação imediata e adaptação
-    - 3.8 Modelos existentes e referências para a estrutura
-- 4. Primeiro contato, ativação e jornada
-    - 4.1 Uma experiência inicial de decisão
-    - 4.2 Perguntas de entrada
-    - 4.3 Ativação do Código
-    - 4.4 Fluxo de aplicação na prática
-    - 4.5 A jornada do usuário
-    - 4.6 O papel da guardiã na transmissão
-- 5. Consciência, tecnologia e canal de comunicação
-    - 5.1 A relação entre tecnologia, consciência e tomada de decisão
-    - 5.2 Como o canal de comunicação é descrito
-- 6. Aplicações e integração
-    - 6.1 Aplicação pessoal, projetos e ensino
-    - 6.2 Adaptações a diferentes contextos
-    - 6.3 Integração com processos existentes
-    - 6.4 Exemplo de aplicação no lançamento de um produto
-    - 6.5 Aplicação em larga escala
-- 7. Resultados, impacto e validação
-    - 7.1 Benefícios esperados
-    - 7.2 Resultados mensuráveis na apresentação
-    - 7.3 Indicadores de validação externa
-    - 7.4 Testes, análise de padrões e adaptação contínua
-- 8. Implementação, Portal de Ativação e expansão
-    - 8.1 O que precisa ser criado
-    - 8.2 Proposta do Portal de Ativação
-    - 8.3 Plataformas e formatos de implementação
-    - 8.4 Primeiros movimentos de materialização
-    - 8.5 Setores iniciais e expansão planejada
-    - 8.6 Expansão, multiplicação e autoatualização
-- 9. Identidade e representação visual
-    - 9.1 A energia da metodologia e sua identidade
-    - 9.2 Geometria e símbolos
-    - 9.3 O toroide, o prateado e o dourado
-- 10. Impacto e visão de futuro
-    - 10.1 Impacto no nível individual e coletivo
-    - 10.2 Visão de futuro e desdobramentos potenciais
-    - 10.3 Objetivo maior do projeto
-    - 10.4 Comunicação entre dimensões na visão do projeto
-- 11. Fontes da edição
+- [1. Introdução](#1-introdução)
+- [2. Origem, propósito e conceitos-chave](#2-origem-propósito-e-conceitos-chave)
+    - [2.1 A percepção inicial e a formulação do Código](#21-a-percepção-inicial-e-a-formulação-do-código)
+    - [2.2 O que é o Código de Navegação](#22-o-que-é-o-código-de-navegação)
+    - [2.3 O problema que o Código procura resolver](#23-o-problema-que-o-código-procura-resolver)
+    - [2.4 O propósito central e o diferencial do projeto](#24-o-propósito-central-e-o-diferencial-do-projeto)
+    - [2.5 Clareza, fluxo e integração](#25-clareza-fluxo-e-integração)
+    - [2.6 Fluidez estrutural, colapso e expansão, ativação do campo de inteligência](#26-fluidez-estrutural-colapso-e-expansão-ativação-do-campo-de-inteligência)
+- [3. Fundamentos e funcionamento](#3-fundamentos-e-funcionamento)
+    - [3.1 Contexto e método](#31-contexto-e-método)
+    - [3.2 Revelação, ancoragem e expansão do fluxo](#32-revelação-ancoragem-e-expansão-do-fluxo)
+    - [3.3 Arquitetura de decisão](#33-arquitetura-de-decisão)
+    - [3.4 Princípios, gatilhos de ativação e pontos de transição](#34-princípios-gatilhos-de-ativação-e-pontos-de-transição)
+    - [3.5 Adaptação da jornada e percursos multidimensionais](#35-adaptação-da-jornada-e-percursos-multidimensionais)
+    - [3.6 A Inteligência do Campo e a dinâmica quântica](#36-a-inteligência-do-campo-e-a-dinâmica-quântica)
+    - [3.7 Simplicidade, aplicação imediata e adaptação](#37-simplicidade-aplicação-imediata-e-adaptação)
+    - [3.8 Modelos existentes e referências para a estrutura](#38-modelos-existentes-e-referências-para-a-estrutura)
+- [4. Primeiro contato, ativação e jornada](#4-primeiro-contato-ativação-e-jornada)
+    - [4.1 Uma experiência inicial de decisão](#41-uma-experiência-inicial-de-decisão)
+    - [4.2 Perguntas de entrada](#42-perguntas-de-entrada)
+    - [4.3 Ativação do Código](#43-ativação-do-código)
+    - [4.4 Fluxo de aplicação na prática](#44-fluxo-de-aplicação-na-prática)
+    - [4.5 A jornada do usuário](#45-a-jornada-do-usuário)
+    - [4.6 O papel da guardiã na transmissão](#46-o-papel-da-guardiã-na-transmissão)
+- [5. Consciência, tecnologia e canal de comunicação](#5-consciência-tecnologia-e-canal-de-comunicação)
+    - [5.1 A relação entre tecnologia, consciência e tomada de decisão](#51-a-relação-entre-tecnologia-consciência-e-tomada-de-decisão)
+    - [5.2 Como o canal de comunicação é descrito](#52-como-o-canal-de-comunicação-é-descrito)
+- [6. Aplicações e integração](#6-aplicações-e-integração)
+    - [6.1 Aplicação pessoal, projetos e ensino](#61-aplicação-pessoal-projetos-e-ensino)
+    - [6.2 Adaptações a diferentes contextos](#62-adaptações-a-diferentes-contextos)
+    - [6.3 Integração com processos existentes](#63-integração-com-processos-existentes)
+    - [6.4 Exemplo de aplicação no lançamento de um produto](#64-exemplo-de-aplicação-no-lançamento-de-um-produto)
+    - [6.5 Aplicação em larga escala](#65-aplicação-em-larga-escala)
+- [7. Resultados, impacto e validação](#7-resultados-impacto-e-validação)
+    - [7.1 Benefícios esperados](#71-benefícios-esperados)
+    - [7.2 Resultados mensuráveis na apresentação](#72-resultados-mensuráveis-na-apresentação)
+    - [7.3 Indicadores de validação externa](#73-indicadores-de-validação-externa)
+    - [7.4 Testes, análise de padrões e adaptação contínua](#74-testes-análise-de-padrões-e-adaptação-contínua)
+- [8. Implementação, Portal de Ativação e expansão](#8-implementação-portal-de-ativação-e-expansão)
+    - [8.1 O que precisa ser criado](#81-o-que-precisa-ser-criado)
+    - [8.2 Proposta do Portal de Ativação](#82-proposta-do-portal-de-ativação)
+    - [8.3 Plataformas e formatos de implementação](#83-plataformas-e-formatos-de-implementação)
+    - [8.4 Primeiros movimentos de materialização](#84-primeiros-movimentos-de-materialização)
+    - [8.5 Setores iniciais e expansão planejada](#85-setores-iniciais-e-expansão-planejada)
+    - [8.6 Expansão, multiplicação e autoatualização](#86-expansão-multiplicação-e-autoatualização)
+- [9. Identidade e representação visual](#9-identidade-e-representação-visual)
+    - [9.1 A energia da metodologia e sua identidade](#91-a-energia-da-metodologia-e-sua-identidade)
+    - [9.2 Geometria e símbolos](#92-geometria-e-símbolos)
+    - [9.3 O toroide, o prateado e o dourado](#93-o-toroide-o-prateado-e-o-dourado)
+- [10. Impacto e visão de futuro](#10-impacto-e-visão-de-futuro)
+    - [10.1 Impacto no nível individual e coletivo](#101-impacto-no-nível-individual-e-coletivo)
+    - [10.2 Visão de futuro e desdobramentos potenciais](#102-visão-de-futuro-e-desdobramentos-potenciais)
+    - [10.3 Objetivo maior do projeto](#103-objetivo-maior-do-projeto)
+    - [10.4 Comunicação entre dimensões na visão do projeto](#104-comunicação-entre-dimensões-na-visão-do-projeto)
+- [11. Fontes da edição](#11-fontes-da-edição)
 
 ## 1. Introdução
 
