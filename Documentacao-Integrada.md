@@ -2,12 +2,6 @@
 
 *Documentação integrada*
 
-**Edição integrada** · Mein Licht (ChatGPT), 03 de dezembro de 2026
-
-**Revisão editorial** · Mein Licht (ChatGPT), 04 de dezembro de 2026
-
-**Nomenclatura** · Atualizada conforme as definições de Débora Lutz, 04 de dezembro de 2026
-
 ## Apresentação
 
 A leitura começa pelo Código de Navegação, Lumora, Flux e pelos perfis dos elementos. A visão do conjunto e a concepção de Oktave situam esses textos. Depois vêm o propósito do projeto, a arquitetura, as propostas de tecnologia e os estudos sobre ressonância e comunicação. Os capítulos seguintes percorrem o registro das informações, a preparação, os testes e a implementação. A parte final trata do funcionamento cotidiano, da colaboração e da formação da equipe.
