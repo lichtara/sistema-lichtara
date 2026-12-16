@@ -1,5 +1,41 @@
 # Ferramentas e Ativações
 
+## Prévia da integração Lumora–Flux — 16/12/2026
+
+**Estado desta branch:** integração experimental proposta, sem alteração da publicação nem da branch principal. A entrada pública observada em 16/12, intitulada “LICHTARA · Ativações”, coincide com o percurso da versão [2.1 guardada no Drive](https://drive.google.com/file/d/12mDQ8HX4HC16uD-k_f_i1iMIMcCVoHzT/view). Foi verificada visualmente a entrada, a chave Expansão e Clareza, a pausa opcional e o fim de Compreender. A equivalência byte a byte com a publicação não foi verificada. A implementação Astro de novembro foi preservada em `src/legacy/ativacoes/index.astro` e no histórico Git; não é uma segunda rota.
+
+### Implementação
+
+- `src/pages/ativacoes/index.html`: versão visual v2.1, mantendo chaves, percurso, reflexão opcional, três caminhos e cópia de registro. Links discretos na entrada: Explorar em Lumora, Entrar no Flux e Meus movimentos. Observar continua como antes; a experiência guiada de observação permanece futura.
+- Em Compreender e Experimentar, os links de continuidade abrem outra aba para manter o registro de Ativações disponível, sem copiar dados automaticamente. Os fragmentos fixos da URL (`#lumora`, `#flux`, `#movimentos`) somente selecionam a entrada; nunca incluem reflexões.
+- `src/pages/ativacoes/lumora-flux/index.html`: adaptação do protótipo independente v0.2 (original preservado). Lumora 001.05 reproduz a experiência reconstituída na v0.2. Flux tem as oito etapas, transferência seletiva apenas após confirmação, criação directa, plano, registros, revisitas, histórico, estados definidos pela pessoa, encerramento, PDF por impressão, JSON de exportação/importação, acompanhamento, datas opcionais, lembretes internos e calendário ICS voluntário.
+- A chave local `lichtara.ativacoes.lumora-flux.v2` é própria da integração. Nenhum dado do protótipo independente é importado automaticamente. A pessoa pode exportar sua versão anterior e importar conscientemente, sem duplicatas; lembretes importados começam desativados. O armazenamento local é restrito à origem do navegador e não sincroniza entre aparelhos. Se uma cópia antiga detectar alteração em outra aba, não a sobrescreve; recomenda-se não editar simultaneamente. Não é uma garantia de concorrência transacional.
+- Fontes da v0.2 convertidas para WOFF sem reduzir a cobertura; licenças preservadas. Regras de impressão compactadas; registros extensos podem ocupar múltiplas páginas. Ambas as interfaces mantêm `noindex`, ausência de telemetria, e CSP que bloqueia conexões. A consulta opcional ao Acervo é uma navegação pública explícita.
+
+### Testes
+
+```sh
+cd site
+node tests/ativacoes-lumora-flux.cjs
+```
+
+**Resultado em Node 24.24.0:** 29 grupos de regressão Lumora/Flux (26 prévios + acessos, isolamento de armazenamento e detecção de aba desatualizada) e 4 grupos de integração Ativações aprovados. DOM, área de armazenamento e downloads simulados; sintaxe de JavaScript e estrutura HTML verificadas. O PDF anterior foi efetivamente produzido pela autora no Chrome. O novo layout de impressão e o build Astro completo **não foram confirmados**. O executável Chromium do ambiente não abriu (binário ausente).
+
+Para testar no Chromium real, com Playwright instalado no ambiente local, execute `node tests/ativacoes-browser.cjs` (ou use `CHROME_PATH` para indicar uma instalação Chromium). O teste usa servidor HTTP local e contextos isolados com dados fictícios; o build completo é validado separadamente com `npm ci && npm run build`, seguido da prévia. O teste automatizado de navegador foi preparado, mas não concluído neste ambiente.
+
+### Antes de uma publicação de produção
+
+1. Executar build Astro e verificar inexistência de conflito de rota, preservação do Acervo e índice Pagefind.
+2. Repetir os testes em HTTPS ou prévia local real, incluindo 390 × 844 e 320 × 720, acessibilidade de teclado, cópia, retomada, recusa de transferência, impressão, downloads JSON e ICS, importação, exclusões e ausência de conexões externas. Verificar a paginação de registros curtos e longos. Testar notificações efetivas no aplicativo de calendário escolhido.
+3. Só após aprovação técnica, integrar a revisão ao fluxo de publicação manual do Cloudflare Pages (`acervo-lichtara`). Comparar o manifesto de produção antes e depois, preservando os demais arquivos e disponibilizando rollback.
+4. Confirmar entendimento com pessoas novas. Lembretes autônomos em segundo plano, sincronização remota, IA adaptativa e eficácia pedagógica permanecem hipóteses/futuras etapas; não são recursos validados nesta integração.
+
+---
+
+## Registro histórico — versão Astro publicada em novembro de 2026
+
+O texto abaixo documenta o estado da implementação anterior e seus resultados históricos; não constitui validação do código desta branch.
+
 Protótipo do Portal LICHTARA, da entrada à escolha de um caminho de exploração. A rota `/ativacoes/` usa a aplicação Astro em `site/`, com cabeçalho próprio e acesso ao Acervo LICHTARA. [Abrir as Ativações](https://acervo.lichtara.com/ativacoes/)
 
 ## Executar
@@ -62,7 +98,7 @@ A revisão com AT-05 foi publicada manualmente em 23 de novembro de 2026 no proj
 
 | Arquivo | Responsabilidade |
 | --- | --- |
-| [index.astro](src/pages/ativacoes/index.astro) | Seis etapas e confirmação do caminho. |
+| [index.astro](src/legacy/ativacoes/index.astro) | Seis etapas e confirmação do caminho. |
 | [ActivationShell.astro](src/layouts/ActivationShell.astro) | Cabeçalho experiencial, tipografia e link de salto. |
 | [GeometricKey.astro](src/components/ativacoes/GeometricKey.astro) e [SensoryStage.astro](src/components/ativacoes/SensoryStage.astro) | Geometrias e espaços para mídia futura. |
 | [src/lib/ativacoes.ts](src/lib/ativacoes.ts) | Nomes, perguntas, mensagens e temas. |

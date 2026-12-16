@@ -1,0 +1,52 @@
+const {chromium}=require('playwright');
+const {createServer}=require('node:http');
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+const base=path.resolve(__dirname,'../src/pages'),output=fs.mkdtempSync(path.join(require('node:os').tmpdir(),'lichtara-browser-'));
+console.log('Saída temporária (dados fictícios):',output);
+const web=createServer((req,res)=>{const p=path.join(base,new URL(req.url,'http://localhost').pathname,'index.html');if(!p.startsWith(base)||!fs.existsSync(p)){res.writeHead(404);res.end();return}res.setHeader('Content-Type','text/html; charset=utf-8');res.end(fs.readFileSync(p))});
+const pass=(s)=>console.log('PASS',s);
+(async()=>{
+ await new Promise(r=>web.listen(0,'127.0.0.1',r));const url='http://127.0.0.1:'+web.address().port;
+ const browser=await chromium.launch({headless:true,...(process.env.CHROME_PATH?{executablePath:process.env.CHROME_PATH}:{}),args:['--no-sandbox']});
+ try{
+ const context=await browser.newContext({viewport:{width:1440,height:900},reducedMotion:'reduce',acceptDownloads:true});
+ const errors=[],external=[];context.on('page',p=>p.on('pageerror',e=>errors.push(e.message)));context.on('request',r=>{if(!r.url().startsWith(url))external.push(r.url())});
+ const p=await context.newPage();const click=async (page,a)=>page.locator('[data-act="'+a+'"]').click();
+ const assertHead=async (page,re)=>{await page.locator('h1').waitFor();assert.match(await page.locator('h1').innerText(),re)};
+ const localKey='lichtara.ativacoes.lumora-flux.v2';
+ await p.goto(url+'/ativacoes/');await assertHead(p,/Qual destas chaves/);
+ assert.equal(await p.locator('.key').count(),3);assert.equal(await p.locator('.integration-links a').count(),3);
+ await p.screenshot({path:path.join(output,'entrada.png'),fullPage:true});pass('Entrada atual e três acessos diretos');
+ const k=await p.evaluate(()=>localStorage.length);
+ await p.locator('[data-a=k0]').click();await p.locator('[data-a="2"]').click();await p.locator('[data-a="3"]').click();
+ await p.locator('#note').fill('Pergunta de teste sem transferência');
+ await p.locator('[data-a="save"]').click();await p.locator('[data-a="p1"]').click();
+ await assertHead(p,/outras perspectivas/);assert.match(await p.locator('article').innerText(),/Pergunta de teste/);
+ const popupPromise=context.waitForEvent('page');await p.getByRole('link',{name:/Explorar em Lumora/}).click();const l=await popupPromise;await l.waitForLoadState();
+ await assertHead(l,/O que este sinal evoca/);assert.match(await p.locator('article').innerText(),/Pergunta de teste/);assert.equal(await l.locator('#f-initial').inputValue(),'');
+ assert.equal(await l.evaluate(()=>localStorage.length),k);pass('Compreender abre Lumora em outra aba sem copiar registros das Ativações');
+ await l.locator('#f-initial').fill('Associação que deverá ficar para trás');await click(l,'l-register');
+ for(let i=0;i<3;i++)await click(l,'l-ctx-next');
+ await l.locator('#f-revision').fill('Reflexão fictícia escolhida');await click(l,'l-finish-register');await click(l,'handoff');
+ assert.equal(await l.locator('[data-transfer]:checked').count(),0);assert.equal(await l.locator('[data-act=accept]').isEnabled(),false);await l.locator('[data-transfer=revision]').check();await click(l,'accept');
+ await assertHead(l,/colocar em movimento/);assert.match(await l.locator('main').innerText(),/Reflexão fictícia escolhida/);assert.doesNotMatch(await l.locator('main').innerText(),/Associação que deverá ficar para trás/);assert.equal(await l.evaluate(()=>localStorage.getItem('lichtara.ativacoes.lumora-flux.v2')),null);
+ pass('Transferência seletiva e sem armazenamento prévio');
+ await click(l,'ae-context');await l.locator('[data-act=choose-context][data-value=unspecified]').click();assert.equal(await l.locator('#f-intention').inputValue(),'');
+ await l.locator('#f-intention').fill('Intenção de teste');await click(l,'ae-move');await l.locator('#f-nextStep').fill('Passo de teste');await click(l,'ae-plan');await click(l,'plan-skip');await click(l,'save-local');
+ await assertHead(l,/Como está seu movimento/);
+ const saved=()=>l.evaluate(k=>JSON.parse(localStorage.getItem(k)).records,localKey);
+ let data=await saved();assert.equal(data.length,1);assert.equal(data[0].origin.revision,'Reflexão fictícia escolhida');assert.equal(data[0].origin.initial,undefined);
+ await click(l,'record');await l.screenshot({path:path.join(output,'registro.png'),fullPage:true});await l.pdf({path:path.join(output,'registro.pdf'),preferCSSPageSize:true});
+ const jPromise=l.waitForEvent('download');await click(l,'export-one');const d=await jPromise;await d.saveAs(path.join(output,'movimento.json'));const exported=JSON.parse(fs.readFileSync(path.join(output,'movimento.json'),'utf8'));assert.equal(exported.records[0].intention,'Intenção de teste');
+ pass('Plano guardado, registro PDF e download JSON real');
+ await click(l,'record-back');await click(l,'schedule');const yesterday=new Date();yesterday.setDate(yesterday.getDate()-1);const day=[yesterday.getFullYear(),String(yesterday.getMonth()+1).padStart(2,'0'),String(yesterday.getDate()).padStart(2,'0')].join('-');await l.locator('#f-reviewDate').fill(day);assert.equal(await l.locator('#reminder-review').isChecked(),false);await l.locator('#reminder-review').check();await click(l,'save-schedule');await click(l,'calendar');await l.locator('#cal-review').check();await l.locator('#cal-time').fill('08:30');const calPromise=l.waitForEvent('download');await click(l,'download-calendar');const cal=await calPromise;await cal.saveAs(path.join(output,'calendario.ics'));const ics=fs.readFileSync(path.join(output,'calendario.ics'),'utf8');assert.ok(ics.includes('DTSTART:'+day.replaceAll('-','')+'T083000'));assert.doesNotMatch(ics,/Intenção de teste|Reflexão fictícia/);pass('Lembrete voluntário e exportação ICS de data neutra');
+ await l.goto(url+'/ativacoes/lumora-flux/#movimentos');await l.reload();await assertHead(l,/Meus movimentos/);assert.match(await l.locator('main').innerText(),/Lembretes que você escolheu/);await l.locator('[data-act=review-from-list]').click();await l.locator('#f-observedResult').fill('Resultado de teste');await click(l,'save-review');await click(l,'close-cycle');await assertHead(l,/Ciclo|ciclo/);pass('Recuperação, acompanhamento, revisita e encerramento');
+ // A new isolated installation can import explicitly but no imported reminder is automatically enabled.
+ const context2=await browser.newContext({viewport:{width:390,height:844},reducedMotion:'reduce',acceptDownloads:true});const m=await context2.newPage();await m.goto(url+'/ativacoes/lumora-flux/#movimentos');await click(m,'import');await m.locator('#import-file').setInputFiles(path.join(output,'movimento.json'));await m.locator('[data-act=confirm-import-local]').click();await assertHead(m,/Meus movimentos/);const imported=await m.evaluate(k=>JSON.parse(localStorage.getItem(k)).records,localKey);assert.equal(imported.length,1);assert.deepEqual(imported[0].reminders,{start:false,review:false});await m.screenshot({path:path.join(output,'mobile-movimentos.png'),fullPage:true});assert.equal(await m.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);pass('Importação real e tela móvel de acompanhamento');
+ await m.goto(url+'/ativacoes/');await assertHead(m,/Qual destas chaves/);assert.equal(await m.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);await m.screenshot({path:path.join(output,'mobile-entrada.png'),fullPage:true});await m.getByRole('link',{name:'Entrar no Flux',exact:true}).click();await assertHead(m,/colocar em movimento/);assert.doesNotMatch(await m.locator('main').innerText(),/Reflexão fictícia escolhida/);pass('Entrada móvel e acesso direto ao Flux sem herança');
+ await p.locator('[data-a=4]').click();await p.locator('[data-a=p2]').click();const directPopup=context.waitForEvent('page');await p.getByRole('link',{name:/Entrar no Flux/}).click();const f=await directPopup;await f.waitForLoadState();await assertHead(f,/colocar em movimento/);assert.doesNotMatch(await f.locator('main').innerText(),/Pergunta de teste/);
+ await p.locator('[data-a=4]').click();await p.locator('[data-a=p0]').click();await assertHead(p,/O que você sabe/);assert.equal(await p.locator('.integration-path').count(),0);pass('Experimentar abre Flux e Observar permanece inalterado');
+ assert.deepEqual(errors,[]);assert.deepEqual(external,[]);pass('Sem erros JS ou requisições externas nos percursos testados');
+ await context2.close();await context.close();
+ }finally{await browser.close();web.close()}
+})().catch(e=>{console.error(e);web.close();process.exitCode=1});
